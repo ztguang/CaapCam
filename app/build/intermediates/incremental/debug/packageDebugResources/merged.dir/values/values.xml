@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="advice">Advice: %1$s</string>
+    <string name="again">Shoot again</string>
+    <string name="app_name">CAAP Capture Advice</string>
+    <string name="cannot_open_image">Cannot open image</string>
+    <string name="capture">Capture</string>
+    <string name="capture_failed">Capture failed: %1$s</string>
+    <string name="exif_line">ISO %1$s    shutter %2$s    brightness %3$s</string>
+    <string name="gallery">Gallery</string>
+    <string name="hint_bar">A single feasible next-shot action after capture</string>
+    <string name="infer_failed">Inference failed: %1$s</string>
+    <string name="mask_blocked">Without the physics mask the model would suggest %1$s (illegal: %2$s); blocked.</string>
+    <string name="mask_consistent">Unconstrained prediction matches the suggestion.</string>
+    <string name="model_loading">Model is still loading, please wait</string>
+    <string name="model_not_loaded">Model is not loaded</string>
+    <string name="na">n/a</string>
+    <string name="need_camera">Camera permission is required</string>
+    <string name="test_image_missing">Test image not found: %1$s</string>
+    <string name="unknown">unknown</string>
+    <style name="Theme.CaapCam" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+</resources>
